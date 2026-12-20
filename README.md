@@ -1,6 +1,6 @@
 # k-vector-sdf
 
-K1459 · 有符号距离字体 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1459 · 有符号距离字体 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 纯 K 有符号距离场(SDF)字形图元求值器，计算矩形字形外/内有符号距离并按扩散半径映射为 0..255 抗锯齿覆盖值。
 
@@ -11,7 +11,7 @@ K1459 · 有符号距离字体 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) ·
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import vector_sdf;`：
 
 ```sh
-k add kense-labs/k-vector-sdf --version "^0.1.0"
+k add kense-labs/k-vector-sdf --version "^0.1.1"
 k lock
 k audit
 ```
