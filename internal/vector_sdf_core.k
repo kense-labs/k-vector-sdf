@@ -1,4 +1,4 @@
-namespace core;
+namespace vector_sdf_core;
 
 import std;
 

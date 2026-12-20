@@ -1,6 +1,6 @@
 package {
     name = "vector_sdf"
-    version = "0.1.0"
+    version = "0.1.1"
     license = "MIT"
     edition = "2026"
     description = "K1459 K 有符号距离字体 (图形与媒体 / 二维绘图)"

@@ -1,7 +1,7 @@
 namespace vector_sdf;
 
 import std;
-import .internal.core;
+import .internal.vector_sdf_core;
 
 struct SdfSpec {
     px:     i64 = 0,
@@ -33,7 +33,7 @@ fn glyph_distance(req: SdfSpec&) -> SdfResult {
     if req.spread <= 0 || req.spread > 64 {
         return SdfResult { ok: false, rc: 2, .. };
     }
-    let sd = core::box_sdf(req.px, req.py, req.half_w, req.half_h);
-    let a = core::sdf_to_alpha(sd, req.spread);
+    let sd = vector_sdf_core::box_sdf(req.px, req.py, req.half_w, req.half_h);
+    let a = vector_sdf_core::sdf_to_alpha(sd, req.spread);
     return SdfResult { ok: true, rc: 0, signed_dist: sd, alpha_8bit: a, inside: sd <= 0 };
 }
