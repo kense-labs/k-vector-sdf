@@ -19,14 +19,14 @@ struct SdfResult {
     inside:      bool = false,
 }
 
-fn sdf_diagnostic(rc: i64) -> const u8[:] {
+inline fn sdf_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_glyph_extents"; }
     if rc == 2 { return "invalid_sdf_spread"; }
     return "unknown_error";
 }
 
-fn glyph_distance(req: SdfSpec&) -> SdfResult {
+inline fn glyph_distance(req: SdfSpec&) -> SdfResult {
     if req.half_w <= 0 || req.half_h <= 0 {
         return SdfResult { ok: false, rc: 1, .. };
     }
